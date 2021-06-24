@@ -57,7 +57,10 @@ At the end of the .bashrc, add
 ```
 roslaunch turtlebot3_gazebo turtlebot3_empty_world.launch
 ```
-<img src="https://user-images.githubusercontent.com/86387081/123275201-16605500-d53f-11eb-8d82-794475e67cc1.png" width="600" height="600" />
+
+<p align="center">
+<img  src="https://user-images.githubusercontent.com/86387081/123275201-16605500-d53f-11eb-8d82-794475e67cc1.png" width="600" height="600"  />
+</p>
 
 ## How to move the robot?
 Run Teleop Node
@@ -68,4 +71,7 @@ Check the communication between ROS node
 ```
 rqt_graph
 ```
-<img src="https://user-images.githubusercontent.com/86387081/123276239-f41b0700-d53f-11eb-936c-c93ca759ef30.png" width="600" height="600" />
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/86387081/123276239-f41b0700-d53f-11eb-936c-c93ca759ef30.png" width="720" height="720" />
+</p>
