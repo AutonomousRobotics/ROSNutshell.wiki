@@ -1,0 +1,65 @@
+---
+
+# Learn ROS with Turtlebot3 Simulation
+* Ubuntu Version : 18.xx
+* ROS Version : melodic
+## Installation
+### Install with apt-get command
+Follow the official quick start guide 
+
+>[Turtlebot3 Quick Start Guide](https://emanual.robotis.com/docs/en/platform/turtlebot3/quick-start/)
+
+### Building from Source
+1. Clone main respiratory →ROS packages for Turtlebot3 (github.com)
+```
+cd ~/your_ws/src
+git clone https://github.com/ROBOTIS-GIT/turtlebot3.git
+```
+2. Clone simulation package → Simulations for TurtleBot3 (github.com)
+```
+git clone https://github.com/ROBOTIS-GIT/turtlebot3_simulations.git
+```
+3. Build the loaded packages
+```
+cd ./..
+catkin build
+```
+
+
+
+***
+**In case some package is missing,Use rosdep and build again**
+
+
+Install rosdep → rosdep - ROS Wiki
+
+```
+sudo apt-get install python-rosdep
+```
+Install dependency of all packages in the workspace
+```
+rosdep install --from-paths src --ignore-src -r -y
+```
+
+***
+
+5. Source your workspace ***very important***
+```
+source ~/.bashrc
+```
+
+7. Export robot model and Test simulation
+```
+code ~/.bashrc
+```
+At the end of the .bashrc, add
+>export TURTLEBOT3_MODEL=burger
+
+```
+roslaunch turtlebot3_gazebo turtlebot3_empty_world.launch
+```
+
+## How to move the robot?
+Run Navigation Sim
+
+rqt_graph
