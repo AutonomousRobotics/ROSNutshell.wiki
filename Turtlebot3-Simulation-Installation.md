@@ -59,6 +59,7 @@ At the end of the .bashrc, add
 roslaunch turtlebot3_gazebo turtlebot3_empty_world.launch
 ```
 
+
 ## How to move the robot?
 Run Teleop Node
 ```
