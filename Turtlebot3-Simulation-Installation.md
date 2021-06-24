@@ -60,6 +60,11 @@ roslaunch turtlebot3_gazebo turtlebot3_empty_world.launch
 ```
 
 ## How to move the robot?
-Run Navigation Sim
-
+Run Teleop Node
+```
+roslaunch turtlebot3_teleop turtlebot3_teleop_key.launch
+```
+Check the communication between ROS node
+```
 rqt_graph
+```
