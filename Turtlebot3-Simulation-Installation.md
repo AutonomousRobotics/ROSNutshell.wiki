@@ -20,7 +20,7 @@ git clone https://github.com/ROBOTIS-GIT/turtlebot3_simulations.git
 ```
 3. Build the loaded packages
 ```
-cd ./..
+cd ~/your_ws
 catkin build
 ```
 
