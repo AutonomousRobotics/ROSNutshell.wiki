@@ -47,13 +47,19 @@ rosdep install --from-paths src --ignore-src -r -y
 source ~/.bashrc
 ```
 
-7. Export robot model and Test simulation
+6. Export robot model
 ```
 code ~/.bashrc
 ```
 At the end of the .bashrc, add
 >export TURTLEBOT3_MODEL=burger
 
+7. source again
+```
+source ~/.bashrc
+```
+
+8.
 ```
 roslaunch turtlebot3_gazebo turtlebot3_empty_world.launch
 ```
