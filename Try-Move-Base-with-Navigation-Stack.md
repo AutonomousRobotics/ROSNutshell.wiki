@@ -95,3 +95,40 @@ if __name__ == '__main__':
     
 
 ```
+4. make the file executable
+```
+cd ~/your_ws/src/beginner_tutorials/scripts
+chmod +x ./yourfilename.py
+```
+5. run the commander script
+```
+rosrun beginner_tutorials yourfilename.py
+```
+
+## Your Homework
+Make a publisher node publishing PoseStamped message to this commander node
+```
+def commander(self):
+    print("process start")
+    while not rospy.is_shutdown():
+        print("Enter target spearated with comma")
+
+        #target = input() # <--- Change This
+        target = rospy.wait_for_message("your_topic", PoseStamped) # <--- To This
+
+
+        #movebaseGoal = self.get_movebaseGoal_from(target) #<-- Do not need this anymore
+
+        self.client.send_goal(target) #<-- Can pass target directly since target is now PoseStamped
+
+        # Waits for the server to finish performing the action.
+        wait = self.client.wait_for_result()
+        # If the result doesn't arrive, assume the Server is not available
+        if not wait:
+            rospy.loger("Action server not available!")
+            rospy.signal_shutdown("Action server not available!")
+        else:
+        # Result of executing the action
+            print("Goal Reached")
+```
+
